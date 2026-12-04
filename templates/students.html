@@ -1,5 +1,5 @@
-{% extends 'layout.html ' %}
- {% block content %}
+{% extends 'layout.html' %}
+{% block content %}
 
     <h2>Students List</h2>
 
@@ -35,7 +35,7 @@
             <td>
                 <!-- Edit Button -->
                 <a
-                    href="/edit_student//{{ student.student_id}}"
+                    href="/edit_student/{{ student.student_id}}"
                     class="btn btn-success btn-sm"
                 >
                      Edit
@@ -54,11 +54,12 @@
     </tbody>
 </table>
 
-{% endblock %} {% block script %}
+{% endblock %} 
+{% block script %}
 
 <script>
   $(document).ready(function () {
-    $("#students_table").DataTables();
+    $("#students_table").DataTable();
   });
 </script>
 
